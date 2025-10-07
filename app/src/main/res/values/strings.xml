@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MisSensores</string>
+    <string name="mis_sensores">Mis sensores</string>
+    <string name="actualizar">Actualizar</string>
+</resources>
